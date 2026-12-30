@@ -9,8 +9,8 @@ python3 --version
 ## 2. 安装
 
 ```bash
-git clone https://github.com/tanbopiao/yuanyu.git
-cd yuanyu
+git clone https://github.com/tanbopiao/yuanyu-tongshi.git
+cd yuanyu-tongshi
 # 安装与运行方式见 README 快速开始节
 ```
 
